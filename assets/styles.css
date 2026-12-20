@@ -84,3 +84,26 @@ tr:last-child td{border-bottom:0}
  .topic-grid{gap:10px}
  .topic-card{min-height:0}
 }
+
+
+/* Homepage components */
+.quick-link{display:grid;grid-template-columns:38px 1fr 18px;gap:12px;align-items:center;padding:15px 0;border-top:1px solid #2b3c53;color:#edf2f7}
+.quick-link:last-child{border-bottom:1px solid #2b3c53}
+.quick-icon{width:36px;height:36px;display:grid;place-items:center;border:1px solid #36516a;border-radius:8px;color:#00c995;font:700 12px 'Manrope',sans-serif}
+.quick-link b,.quick-link small{display:block}
+.quick-link b{font:700 13px 'Manrope',sans-serif}
+.quick-link small{font-size:11px;color:#9eafc1;margin-top:2px}
+.quick-link i{font-style:normal;color:#00c995}
+.quick-link:hover b{color:#00c995}
+.trust-strip{background:#0d1726;border-block:1px solid #293b52}
+.trust-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:18px 0}
+.trust-inner span{font-size:11px;color:#aab8c7;letter-spacing:.02em}
+.trust-inner b{color:#00c995;margin-right:8px;font:700 11px 'Manrope'}
+.editorial-band{background:#17263b;border-block:1px solid #2b3c53}
+.editorial-inner{display:grid;grid-template-columns:1fr 260px;gap:50px;align-items:center;padding-top:66px;padding-bottom:66px}
+.editorial-inner h2{font:700 clamp(27px,3vw,38px)/1.18 'Manrope',sans-serif;letter-spacing:-1.1px;color:#f0f4f9;margin:0 0 15px}
+.editorial-inner p:not(.eyebrow){max-width:680px;color:#b0bdcc;font-size:14px}
+.editorial-mark{height:170px;border:1px solid #36516a;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,#1d334b,#142238)}
+.editorial-mark span{font:800 66px/.9 'Manrope',sans-serif;letter-spacing:-6px;color:#00c995}
+.editorial-mark small{font-size:9px;letter-spacing:1.5px;color:#9aafc1;margin-top:15px}
+@media(max-width:680px){.quick-link{padding:13px 0}.trust-inner{display:grid;grid-template-columns:1fr 1fr;gap:12px}.editorial-inner{grid-template-columns:1fr;gap:25px;padding-top:48px;padding-bottom:48px}.editorial-mark{height:125px}}
