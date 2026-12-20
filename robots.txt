@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /winnerz.html
 Sitemap: https://agidoxoxb.github.io/freispielbonus/sitemap.xml
